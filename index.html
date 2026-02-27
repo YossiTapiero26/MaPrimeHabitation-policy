@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Politique de confidentialité - MaPrimeHabitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --text-muted: #64748b;
+      --accent: #0f766e;
+      --border: #e2e8f0;
+      --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.05), 0 2px 4px -2px rgb(0 0 0 / 0.05);
+      --radius: 12px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Outfit', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+
+    .header {
+      background: linear-gradient(135deg, #0f766e 0%, #0d9488 50%, #14b8a6 100%);
+      color: white;
+      padding: 2.5rem 1.5rem;
+      text-align: center;
+      box-shadow: var(--shadow);
+    }
+    .header h1 { font-weight: 600; font-size: clamp(1.5rem, 4vw, 2rem); letter-spacing: -0.02em; margin-bottom: 0.5rem; }
+    .header .date { font-size: 0.9rem; opacity: 0.9; }
+
+    .container { max-width: 720px; margin: 0 auto; padding: 2rem 1.5rem 3rem; }
+
+    .card {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 1.75rem 1.5rem;
+      margin-bottom: 1.25rem;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+    }
+    .card h2 {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 0.75rem;
+    }
+    .card p, .card ul { color: var(--text); font-size: 0.95rem; }
+    .card ul { margin: 0.5rem 0 0 1.25rem; }
+    .card li { margin-bottom: 0.35rem; }
+
+    .consent-box {
+      background: linear-gradient(135deg, #ccfbf1 0%, #99f6e4 100%);
+      border: 2px solid var(--accent);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      margin: 1rem 0;
+      font-weight: 500;
+      color: #134e4a;
+    }
+    .consent-box strong { display: block; margin-bottom: 0.5rem; font-size: 0.9rem; }
+
+    .footer {
+      text-align: center;
+      padding: 2rem 1.5rem;
+      background: var(--card);
+      border-top: 1px solid var(--border);
+      margin-top: 2rem;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+    .footer a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    .footer a:hover { text-decoration: underline; }
+    .footer .brand { font-weight: 600; color: var(--text); margin-bottom: 0.5rem; }
+
+    @media (max-width: 600px) {
+      .container { padding: 1.5rem 1rem 2rem; }
+      .card { padding: 1.25rem 1rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <h1>Politique de confidentialité</h1>
+    <p class="date">Dernière mise à jour : 27 février 2026</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>1. Données collectées</h2>
+      <p>Prénom, nom, téléphone, email, code postal, situation logement (propriétaire/locataire/autre), besoins en travaux énergétiques. Ces données peuvent être transmises via notre formulaire ou via des campagnes publicitaires (ex. Meta) lorsque vous y répondez.</p>
+    </section>
+
+    <section class="card">
+      <h2>2. Utilisation des données</h2>
+      <p>Uniquement pour vous recontacter suite à votre demande (audit gratuit, aides MaPrimeRénov', CEE) et vous adresser une proposition adaptée. Pas de revente de données à des tiers.</p>
+    </section>
+
+    <section class="card">
+      <h2>3. Consentement au contact</h2>
+      <div class="consent-box">
+        <strong>En soumettant ce formulaire ou en répondant à une annonce, j'accepte d'être contacté(e) par téléphone et par e-mail par MaPrimeHabitation pour répondre à ma demande. Ce contact peut intervenir même si je suis inscrit(e) sur Bloctel, dès lors qu'il répond à ma demande sollicitée.</strong>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>4. Conservation</h2>
+      <p>Données conservées 12 mois maximum si pas de suivi, puis supprimées. Données hébergées en France, échanges sécurisés (HTTPS).</p>
+    </section>
+
+    <section class="card">
+      <h2>5. Vos droits (RGPD)</h2>
+      <p>Accès, rectification, suppression, opposition : <a href="mailto:contact@maprimehabitation.fr" style="color: var(--accent); font-weight: 500;">contact@maprimehabitation.fr</a>. Réclamation possible auprès de la CNIL.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="brand">MaPrimeHabitation</p>
+    <p>© 2026 · <a href="mailto:contact@maprimehabitation.fr">Nous contacter</a></p>
+  </footer>
+</body>
+</html>
